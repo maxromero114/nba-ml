@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Env
+.env
+
+# ML artifacts — commit model.pkl and scaler.pkl so Railway has them
+# but exclude the CSV training data (large file)
+backend/ml_artifacts/historical_games.csv
+
+# Cache
+backend/cache_store/*
+!backend/cache_store/.gitkeep
+
+# macOS
+.DS_Store

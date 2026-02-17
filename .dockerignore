@@ -1,0 +1,8 @@
+**/__pycache__
+**/*.pyc
+**/.env
+.git
+.gitignore
+README.md
+backend/cache_store/*
+!backend/cache_store/.gitkeep

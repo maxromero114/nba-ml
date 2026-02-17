@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NBA Oracle — Game Predictions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/cards.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <header class="app-header">
+    <div class="container">
+      <div class="header-logo">🏀</div>
+      <h1 class="header-title">NBA <span>Oracle</span></h1>
+      <p class="header-sub">Advanced AI predictions &middot; Updated daily &middot; Real-time injury data</p>
+
+      <div class="header-meta">
+        <span class="date-badge" id="date-badge">Today</span>
+        <button class="refresh-btn" id="refresh-btn">
+          <span class="refresh-icon">↻</span>
+          Refresh
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Status Bar ── -->
+  <div class="container">
+    <div class="status-bar">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">Loading predictions...</span>
+    </div>
+  </div>
+
+  <!-- ── Error ── -->
+  <div class="container">
+    <div class="error-state" id="error-state"></div>
+  </div>
+
+  <!-- ── Loading ── -->
+  <div class="container">
+    <div class="loading-state active" id="loading-state">
+      <div class="dots">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+      <span class="loading-text">Crunching the numbers...</span>
+    </div>
+  </div>
+
+  <!-- ── Game Grid ── -->
+  <main class="container">
+    <div class="game-grid" id="game-grid"></div>
+  </main>
+
+  <!-- ── Empty State ── -->
+  <div class="container">
+    <div class="empty-state" id="empty-state">
+      <div class="empty-court">🏟</div>
+      <h3>No games tonight</h3>
+      <p class="empty-sub">The league takes a breather. Check back on the next game day for fresh picks.</p>
+      <div class="next-games-label">Typical game nights</div>
+      <div class="upcoming-chips">
+        <span class="upcoming-chip">Monday</span>
+        <span class="upcoming-chip">Tuesday</span>
+        <span class="upcoming-chip">Wednesday</span>
+        <span class="upcoming-chip">Thursday</span>
+        <span class="upcoming-chip">Friday</span>
+        <span class="upcoming-chip">Saturday</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Detail Modal ── -->
+  <div class="modal-overlay" id="detail-modal"></div>
+
+  <!-- ── Scripts ── -->
+  <script src="./js/utils.js"></script>
+  <script src="./js/api.js"></script>
+  <script src="./js/render.js"></script>
+  <script src="./js/animations.js"></script>
+  <script src="./js/app.js"></script>
+
+</body>
+</html>
